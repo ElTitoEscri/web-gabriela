@@ -7,5 +7,50 @@
     "tratamiento": "Reconstrucción directa con composite del borde incisal",
     "antes": "img/casos/incisivo-fracturado-antes.jpg",
     "despues": "img/casos/incisivo-fracturado-despues.jpg"
+  },
+  {
+    "titulo": "Restauración del borde incisal de incisivo central",
+    "categoria": "Estética",
+    "fecha": "",
+    "descripcion": "Paciente con un pequeño defecto en el borde incisal de un incisivo central superior. Se restauró la forma del diente integrándolo con el resto de la sonrisa.",
+    "tratamiento": "Restauración directa con composite",
+    "antes": "img/casos/incisal-central-antes.jpg",
+    "despues": "img/casos/incisal-central-despues.jpg"
+  },
+  {
+    "titulo": "Reconstrucción de incisivos centrales fracturados",
+    "categoria": "Restauradora",
+    "fecha": "",
+    "descripcion": "Paciente con fractura de los bordes incisales de ambos incisivos centrales superiores. Se reconstruyó su forma y longitud para recuperar la función y la estética.",
+    "tratamiento": "Reconstrucción directa con composite",
+    "antes": "img/casos/centrales-fracturados-antes.jpg",
+    "despues": "img/casos/centrales-fracturados-despues.jpg"
+  },
+  {
+    "titulo": "Remodelado de bordes incisales",
+    "categoria": "Estética",
+    "fecha": "",
+    "descripcion": "Paciente con desgaste e irregularidades en los bordes de los incisivos centrales. Se devolvió una forma uniforme y armónica a la sonrisa.",
+    "tratamiento": "Adición de composite en bordes incisales",
+    "antes": "img/casos/bordes-incisales-antes.jpg",
+    "despues": "img/casos/bordes-incisales-despues.jpg"
+  },
+  {
+    "titulo": "Armonización de incisivos centrales",
+    "categoria": "Estética",
+    "fecha": "",
+    "descripcion": "Paciente con asimetría de forma y tamaño entre los incisivos centrales superiores. Se igualaron sus proporciones para conseguir una sonrisa más simétrica.",
+    "tratamiento": "Remodelado con composite",
+    "antes": "img/casos/armonizacion-centrales-antes.jpg",
+    "despues": "img/casos/armonizacion-centrales-despues.jpg"
+  },
+  {
+    "titulo": "Cierre de diastema y reconstrucción de incisivo fracturado",
+    "categoria": "Estética",
+    "fecha": "",
+    "descripcion": "Paciente con fractura de un incisivo central y espacio entre los centrales superiores. Se reconstruyó el diente y se cerró el diastema en la misma intervención.",
+    "tratamiento": "Reconstrucción y cierre de diastema con composite",
+    "antes": "img/casos/diastema-fractura-antes.jpg",
+    "despues": "img/casos/diastema-fractura-despues.jpg"
   }
 ]
