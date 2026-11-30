@@ -113,9 +113,13 @@ async function cargarCasos() {
     // Más recientes primero
     // El panel guarda los casos como una lista: [ {caso}, {caso}, ... ]
     const lista = Array.isArray(datos) ? datos : (datos.casos || []);
-    todosLosCasos = lista.sort((a, b) =>
-      (b.fecha || '').localeCompare(a.fecha || '')
-    );
+
+    // Orden: primero los destacados y, dentro de cada grupo, el mismo orden
+    // que tienen en el panel (Gabriela los ordena allí)
+    todosLosCasos = [
+      ...lista.filter(c => c.destacado),
+      ...lista.filter(c => !c.destacado)
+    ];
 
     pintarFiltros();
     pintarCasos(todosLosCasos);

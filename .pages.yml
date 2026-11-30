@@ -17,6 +17,10 @@ content:
     format: json
     list: true
     fields:
+      - name: destacado
+        label: Destacado
+        description: Si lo marcas, el caso aparece de los primeros en la web.
+        type: boolean
       - name: titulo
         label: Título del caso
         type: string
