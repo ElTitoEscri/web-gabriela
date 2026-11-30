@@ -1,0 +1,58 @@
+# Configuración del panel de Pages CMS (https://app.pagescms.org)
+# Define qué puede editar Gabriela y cómo es el formulario.
+
+media:
+  - name: casos
+    label: Fotos de casos
+    input: img/casos       # dónde se guardan las fotos en el repositorio
+    output: img/casos      # ruta que se escribe en casos.json
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+
+content:
+  - name: casos
+    label: Casos clínicos
+    type: file
+    path: data/casos.json
+    format: json
+    list: true
+    fields:
+      - name: titulo
+        label: Título del caso
+        type: string
+        required: true
+      - name: categoria
+        label: Categoría
+        type: select
+        required: true
+        options:
+          values:
+            - Estética
+            - Restauradora
+            - Periodoncia
+            - Endodoncia
+            - Prótesis
+            - Ortodoncia
+            - Cirugía
+            - Odontopediatría
+      - name: fecha
+        label: Fecha del tratamiento
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: descripcion
+        label: Descripción
+        description: Breve explicación del caso (2-3 frases).
+        type: text
+        required: true
+      - name: tratamiento
+        label: Tratamiento realizado
+        type: string
+      - name: antes
+        label: Foto de antes
+        description: Sin cara ni nada que identifique al paciente.
+        type: image
+      - name: despues
+        label: Foto de después
+        description: Intenta que tenga el mismo encuadre que la de antes.
+        type: image

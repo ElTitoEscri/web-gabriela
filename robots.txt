@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# CAMBIAR cuando haya dominio
+Sitemap: https://eltitoescri.github.io/web-gabriela/sitemap.xml
